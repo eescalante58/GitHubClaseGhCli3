@@ -7,8 +7,13 @@ app = FastAPI()
 
 @app.get("/familia")
 def get_familia():
-    rows = ["Amin", "Marce", "Miranda"]
+    rows = ["Eduardo", "Moanita", "Natalia", "Augusto", "Victor", "Lolo", "Claudia", "Adriana"]
     return rows
+
+@app.get("/misequipos")
+def get_misequipos():
+    rows = ["Real Madrid", "Barcelona", "Milan", "Inter"]
+    return rows    
 
 @app.get("/superheroesDC")
 def get_superheroes():
